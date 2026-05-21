@@ -1,0 +1,31 @@
+/* Sightline Geospatial — Design Tokens (LOCKED) */
+
+:root {
+  /* Colors */
+  --ink:        #1B2A4A;
+  --ink-2:      #2A3B65;
+  --ink-deep:   #101A33;
+  --ink-dim:    rgba(27,42,74,0.55);
+  --ink-faint:  rgba(27,42,74,0.30);
+  --rule:       rgba(27,42,74,0.16);
+  --paper:      #F6F7F9;        /* screen */
+  --paper-print:#FFFFFF;        /* print only — natural stock shows through */
+  --paper-deep: #ECEFF3;
+  --accent:     #2563EB;        /* cobalt — accent on light */
+  --signal:     #7DD3FC;        /* sky-cyan — accent on navy */
+  --ok:         #0EA371;
+  --draft:      #C97A1C;        /* amber — DRAFT/PRELIMINARY banners ONLY */
+
+  /* Fonts */
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-body:    'Newsreader', Georgia, serif;
+  --font-sans:    'Geist', -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout */
+  --page-max:       1440px;
+  --left-rail:      56px;
+  --content-px:     48px;
+  --section-gap:    64px;
+  --card-padding:   24px;
+}

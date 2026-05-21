@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 50" width="850" height="50">
+  
+  <rect width="850" height="50" fill="#FFFFFF"></rect>
+  <rect x="0" y="0" width="36" height="50" fill="#1B2A4A"></rect>
+  <line x1="56" y1="15" x2="800" y2="15" stroke="#1B2A4A" stroke-width="0.6"></line>
+  <text x="56" y="36" font-family="JetBrains Mono, monospace" font-weight="500" font-size="8" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">SIGHTLINE GEOSPATIAL · CONFIDENTIAL</text>
+</svg>

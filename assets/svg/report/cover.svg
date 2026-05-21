@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" width="850" height="1100">
+  
+  <rect width="850" height="1100" fill="#FFFFFF"></rect>
+  <rect x="0" y="0" width="48" height="1100" fill="#1B2A4A"></rect>
+  <text x="24" y="540" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" letter-spacing="4" fill="rgba(246,247,249,0.85)" transform="rotate(-90 24 540)" text-anchor="middle">FIELD REPORT · VOLUME III · 2026</text>
+  <g transform="translate(80, 70)">
+    <g transform="scale(2.1)">
+      <path d="M3 11 L3 3 L11 3" stroke="#1B2A4A" stroke-width="2.4" fill="none" stroke-linecap="square"></path>
+      <path d="M25 3 L33 3 L33 11" stroke="#1B2A4A" stroke-width="2.4" fill="none" stroke-linecap="square"></path>
+      <path d="M33 25 L33 33 L25 33" stroke="#1B2A4A" stroke-width="2.4" fill="none" stroke-linecap="square"></path>
+      <path d="M11 33 L3 33 L3 25" stroke="#1B2A4A" stroke-width="2.4" fill="none" stroke-linecap="square"></path>
+      <line x1="18" y1="11" x2="18" y2="25" stroke="#1B2A4A" stroke-width="1.8"></line>
+      <line x1="11" y1="18" x2="25" y2="18" stroke="#1B2A4A" stroke-width="1.8"></line>
+      <circle cx="18" cy="18" r="2.8" fill="#2563EB"></circle>
+    </g>
+    <text x="94" y="46" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="38" letter-spacing="-1.2" fill="#1B2A4A">Sightline</text>
+    <text x="94" y="65" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" letter-spacing="3" fill="rgba(27,42,74,0.55)">GEOSPATIAL</text>
+  </g>
+  <text x="770" y="92" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">sightlinegeospatial.com</text>
+  <line x1="80" y1="160" x2="770" y2="160" stroke="#1B2A4A" stroke-width="0.8"></line>
+  <text x="80" y="220" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="3" fill="#2563EB">§ FIELD REPORT</text>
+  <text x="80" y="240" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">[MISSION ID] · [PROJECT TYPE]</text>
+  <text x="80" y="370" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="68" letter-spacing="-2.2" fill="#1B2A4A">[Mission Title]</text>
+  <text x="80" y="430" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="68" letter-spacing="-2.2" fill="#1B2A4A">[Site Name]</text>
+  <text x="80" y="490" font-family="Newsreader, serif" font-weight="400" font-style="italic" font-size="22" fill="#1B2A4A">Prepared for [Client Name].</text>
+  <text x="80" y="520" font-family="Newsreader, serif" font-weight="400" font-style="italic" font-size="22" fill="#1B2A4A">Captured under [Compliance Frame].</text>
+  <line x1="80" y1="600" x2="770" y2="600" stroke="#1B2A4A" stroke-width="0.6"></line>
+  <g font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">
+    <text x="80" y="635" fill="rgba(27,42,74,0.55)" font-weight="500">MISSION</text>
+    <text x="80" y="660" fill="#1B2A4A" font-weight="700">SGL-XXXX</text>
+    <text x="80" y="700" fill="rgba(27,42,74,0.55)" font-weight="500">DATE OF FLIGHT</text>
+    <text x="80" y="725" fill="#1B2A4A" font-weight="700">DD MMM YYYY</text>
+    <text x="80" y="765" fill="rgba(27,42,74,0.55)" font-weight="500">LOCATION</text>
+    <text x="80" y="790" fill="#1B2A4A" font-weight="700">LL.LLLL°N · LL.LLLL°W</text>
+    <text x="80" y="808" fill="#1B2A4A" font-weight="500">[County, State]</text>
+    <text x="80" y="848" fill="rgba(27,42,74,0.55)" font-weight="500">AREA</text>
+    <text x="80" y="873" fill="#1B2A4A" font-weight="700">XXX acres</text>
+    <text x="430" y="635" fill="rgba(27,42,74,0.55)" font-weight="500">PILOT-IN-COMMAND</text>
+    <text x="430" y="660" fill="#1B2A4A" font-weight="700">[Name] · PT-XXXXX</text>
+    <text x="430" y="700" fill="rgba(27,42,74,0.55)" font-weight="500">AIRCRAFT</text>
+    <text x="430" y="725" fill="#1B2A4A" font-weight="700">Freefly Astro Max · NDAA</text>
+    <text x="430" y="765" fill="rgba(27,42,74,0.55)" font-weight="500">SENSORS</text>
+    <text x="430" y="790" fill="#1B2A4A" font-weight="700">[Sensor Stack]</text>
+    <text x="430" y="848" fill="rgba(27,42,74,0.55)" font-weight="500">DELIVERABLE GRADE</text>
+    <text x="430" y="873" fill="#2563EB" font-weight="700">ASPRS CLASS II</text>
+  </g>
+  <line x1="80" y1="920" x2="770" y2="920" stroke="#1B2A4A" stroke-width="0.6"></line>
+  <g font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2.5" font-weight="500">
+    <text x="80" y="960" fill="#2563EB">NDAA · §889 COMPLIANT</text>
+    <text x="80" y="980" fill="rgba(27,42,74,0.55)">FAA PART 107 · BLUE UAS CLEARED · $2M AVIATION LIABILITY</text>
+    <text x="770" y="960" text-anchor="end" fill="#1B2A4A">REPORT VERSION 1.0</text>
+    <text x="770" y="980" text-anchor="end" fill="rgba(27,42,74,0.55)">ISSUED [DD MMM YYYY]</text>
+  </g>
+  <line x1="80" y1="1000" x2="770" y2="1000" stroke="#1B2A4A" stroke-width="0.6"></line>
+  <text x="80" y="1040" font-family="JetBrains Mono, monospace" font-weight="500" font-size="9" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">SIGHTLINE GEOSPATIAL · 1502 BROWN DEER RD · CORALVILLE, IA · 52241 · +1 (319) 326-7212</text>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 75" width="850" height="75">
+  
+  <rect width="850" height="75" fill="#FFFFFF"></rect>
+  <line x1="64" y1="18" x2="820" y2="18" stroke="#1B2A4A" stroke-width="0.6"></line>
+  <text x="64" y="40" font-family="JetBrains Mono, monospace" font-weight="500" font-size="9" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">© 2026 SIGHTLINE GEOSPATIAL LLC · CORALVILLE, IA</text>
+  <text x="820" y="40" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="500" font-size="9" letter-spacing="2.5" fill="rgba(27,42,74,0.55)">PAGE</text>
+  <text x="64" y="58" font-family="JetBrains Mono, monospace" font-weight="500" font-size="9" letter-spacing="2.5" fill="#2563EB">FAA PART 107 · NDAA §889 · BLUE UAS · $2M AVIATION LIABILITY</text>
+</svg>
